@@ -1,0 +1,645 @@
+/* ================= THEME STYLES ================= */
+
+/* 🌙 Dark Theme - Complete */
+body.dark-theme {
+  background-color: #000 !important;
+  color: #fff !important;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.dark-theme {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.dark-theme .service-card,
+.dark-theme .services-container,
+.dark-theme .services-section,
+.dark-theme .services-grid,
+.dark-theme .service-box {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.dark-theme .btn,
+.dark-theme .navbar {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.dark-theme .brands-section,
+.dark-theme .brand-slider-wrapper {
+  background-color: #000 !important;
+}
+
+.dark-theme .brand-name {
+  color: white !important;
+}
+
+.dark-theme .second {
+  color: rgb(222, 228, 233) !important;
+}
+
+.dark-theme .service-box {
+  background: #111111 !important;
+  border: 1px solid #333333 !important;
+}
+
+.dark-theme .service-icon {
+  background: #222222 !important;
+  border: 1px solid #333333 !important;
+}
+
+.dark-theme .service-title {
+  color: #ffffff !important;
+}
+
+.dark-theme .service-description {
+  color: #bbbbbb !important;
+}
+
+.dark-theme .subtitle {
+  color: #cccccc !important;
+}
+
+.dark-theme .intro-text {
+  color: #999999 !important;
+}
+
+.dark-theme .service-text {
+  color: #ccc !important;
+}
+
+/* ☀️ Light Theme - Complete */
+body.light-theme {
+  background-color: #fff !important;
+  color: #000 !important;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.light-theme {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+.light-theme .service-card,
+.light-theme .services-container,
+.light-theme .services-section,
+.light-theme .services-grid,
+.light-theme .service-box {
+  background-color: #f8f9fa !important;
+  color: #000 !important;
+}
+
+.light-theme .btn,
+.light-theme .navbar {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+.light-theme .brands-section,
+.light-theme .brand-slider-wrapper {
+  background-color: #fff !important;
+}
+
+.light-theme .brand,
+.light-theme h1,
+.light-theme h2,
+.light-theme h3,
+.light-theme h4,
+.light-theme h5,
+.light-theme h6,
+.light-theme p,
+.light-theme span {
+  color: #000 !important;
+}
+
+.light-theme .second {
+  color: #333 !important;
+}
+
+.light-theme .service-box {
+  background: #ffffff !important;
+  border: 1px solid #dee2e6 !important;
+}
+
+.light-theme .service-icon {
+  background: #f8f9fa !important;
+  border: 1px solid #dee2e6 !important;
+  color: #000 !important;
+}
+
+.light-theme .service-title {
+  color: #000 !important;
+}
+
+.light-theme .service-description {
+  color: #6c757d !important;
+}
+
+.light-theme .subtitle {
+  color: #6c757d !important;
+}
+
+.light-theme .intro-text {
+  color: #6c757d !important;
+}
+
+.light-theme .service-text {
+  color: #6c757d !important;
+}
+
+.light-theme .about-section {
+  background: #f9f9f9 !important;
+}
+
+.light-theme .about-text {
+  color: #333 !important;
+}
+
+/* Body default styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Common Components */
+.btn-success {
+  background-color: #00d084 !important;
+  border: none;
+}
+
+/* Navbar Background */
+.bg-black {
+  background-color: #000 !important;
+}
+
+.light-theme .bg-black {
+  background-color: #fff !important;
+}
+
+/* Custom Button */
+.custom-btn {
+  position: relative;
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  border: 2px solid #00d084;
+  background-color: transparent;
+  color: #00d084;
+  transition: all 0.4s ease-in-out;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Default text */
+.custom-btn .default-text {
+  display: inline-block;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* Hover text (hidden by default) */
+.custom-btn .hover-text {
+  position: absolute;
+  top: 100%; /* hidden below */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  color: #00d084;
+}
+
+/* On hover: shift Let's Talk up and bring Go Start */
+.custom-btn:hover .default-text {
+  transform: translateY(-150%);
+  opacity: 0;
+}
+
+.custom-btn:hover .hover-text {
+  top: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+.second {
+  text-align: center;
+  margin-top: 35px;
+  transition: color 0.5s ease;
+}
+
+/* Brands Section - Fixed for mobile */
+.brands-section {
+  overflow: hidden;
+  position: relative;
+  transition: background-color 0.5s ease;
+}
+
+.brand-slider-wrapper {
+  width: 100%;
+  overflow: hidden;
+  transition: background-color 0.5s ease;
+}
+
+.slide-track {
+  display: flex;
+  animation: scrollLeft 20s linear infinite;
+  width: max-content;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.brand {
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: color 0.5s ease;
+}
+
+/* Green Line */
+.green-line {
+  width: 100%;
+  height: 4px;
+  background-color: #00d084;
+  border-radius: 2px;
+}
+
+/* Services Section */
+.services-section {
+  padding: 3rem 0;
+  transition: background-color 0.5s ease;
+}
+
+.service-heading {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+.service-subheading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+  transition: color 0.5s ease;
+}
+
+.service-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  transition: color 0.5s ease;
+}
+
+.service-card {
+  background-color: #1a1a1a;
+  border-left: 4px solid #28a745;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.light-theme .service-card {
+  background-color: #ffffff !important;
+  border-left: 4px solid #28a745;
+  border: 1px solid #dee2e6;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service-title {
+  color: #28a745;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.service-text {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+  transition: color 0.5s ease;
+}
+
+/* About Section */
+.about-section {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Typing animation for title */
+.typing {
+  display: inline-block;
+  border-right: 2px solid #198754;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(15, end), blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: #198754; }
+}
+
+.about-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #198754;
+}
+
+.about-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: color 0.5s ease;
+}
+
+/* Image hover animation */
+.about-img-wrapper {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.about-img {
+  transition: transform 0.5s ease, filter 0.3s ease;
+  width: 100%;
+  height: auto;
+}
+
+.about-img:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+Footer
+.footer {
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.dark-theme .footer {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.light-theme .footer {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+.newsletter-box {
+  border: 1px solid #198754;
+  background: transparent;
+}
+
+.newsletter-input input {
+  border-radius: 50px 0 0 50px;
+  padding: 12px 20px;
+}
+
+.newsletter-input button {
+  border-radius: 0 50px 50px 0;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+}
+
+/* Services Container Specific */
+.services-container {
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.light-theme .services-container {
+  background-color: #f8f9fa !important;
+  color: #000000 !important;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #00ff00;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  transition: color 0.5s ease;
+}
+
+.subtitle span {
+  color: #00ff00;
+}
+
+.intro-text {
+  font-size: 14px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+  transition: color 0.5s ease;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  transition: background-color 0.5s ease;
+}
+
+.service-box {
+  border-radius: 6px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  height: 100%;
+  cursor: pointer;
+}
+
+.service-box:hover {
+  border-color: #00ff00;
+  transform: translateY(-3px);
+}
+
+.service-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.service-box:hover .service-icon {
+  border-color: #00ff00;
+}
+
+.service-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  line-height: 1.3;
+  transition: color 0.5s ease;
+}
+
+.service-description {
+  font-size: 13px;
+  line-height: 1.4;
+  transition: color 0.5s ease;
+}
+
+/* ===================== */
+/*   RESPONSIVE DESIGN   */
+/* ===================== */
+
+/* For tablets and smaller laptops (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .navbar .nav-link {
+    margin-right: 1rem;
+    font-size: 1rem;
+  }
+
+  .brand {
+    width: 180px;
+  }
+}
+
+/* For tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar-brand {
+    font-size: 1.5rem !important;
+  }
+
+  /* Hero Section */
+  .display-5 {
+    font-size: 2rem !important;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  /* Brand logos */
+  .brand {
+    width: 150px;
+  }
+  
+  .brand-name {
+    font-size: 1.2rem;
+  }
+
+  /* Services */
+  .service-subheading {
+    font-size: 1.75rem;
+  }
+}
+
+/* For mobile phones (max-width: 576px) */
+@media (max-width: 576px) {
+  /* Navbar */
+  .navbar {
+    padding: 0.5rem 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem !important;
+  }
+
+  /* Hero Section */
+  .display-5 {
+    font-size: 1.75rem !important;
+  }
+  
+  .hero-section p {
+    font-size: 0.9rem;
+  }
+
+  /* Brand logos smaller */
+  .brand {
+    width: 120px;
+    padding: 5px;
+  }
+  
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  /* Buttons */
+  .custom-btn {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.5rem;
+    max-width: 160px;
+  }
+
+  /* Services spacing */
+  .service-card {
+    padding: 1rem;
+  }
+  
+  .service-title {
+    font-size: 1rem;
+  }
+  
+  .about-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 375px) {
+  .brand {
+    width: 100px;
+  }
+  
+  .brand-name {
+    font-size: 0.9rem;
+  }
+  
+  .display-5 {
+    font-size: 1.5rem !important;
+  }
+}
